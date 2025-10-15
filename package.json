@@ -1,0 +1,21 @@
+{
+  "name": "prisma-issue-repro-long-model-names",
+  "version": "0.0.0",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "prepare": "rm -r generated; prisma generate"
+  },
+  "devDependencies": {
+    "@types/node": "^24.7.2",
+    "prisma": "^6.17.1",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@prisma/adapter-pg": "^6.17.1",
+    "@prisma/client": "^6.17.1",
+    "dotenv": "^17.2.3",
+    "dotenv-expand": "^12.0.3"
+  }
+}
